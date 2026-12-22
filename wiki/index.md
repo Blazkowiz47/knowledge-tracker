@@ -16,7 +16,7 @@ This is the main index for the knowledge base.
 - Canonical node roles and project paths live under `system/registry/`.
 - Project memories are initialized through `/initialise-project`.
 - Daily, monthly, and yearly knowledge-base logs are maintained through `system/procedures/maintain_daily_log.md`.
-- Project repositories keep date-wise operational notes in `memory/notes/`.
+- Project repositories keep journals in `memory/active/<node>/` and `memory/history/`. Older projects can still use `memory/notes/`.
 - This knowledge base ingests project memories into compact workstream summaries.
 
 ## Maintenance Notes

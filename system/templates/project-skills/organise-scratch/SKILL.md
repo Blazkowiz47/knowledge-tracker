@@ -3,20 +3,18 @@ name: organise-scratch
 description: Use only when the user invokes /organise-scratch or asks to route project-local scratch notes into durable project memory files.
 ---
 
-# Organise Scratch
+# Organise scratch
 
-Follow the project `AGENTS.md` memory directives. This skill is a project-local shortcut; it does not override project instructions.
+Follow AGENTS.md. For version 2, read the sibling remember skill's
+references/progressive-memory.md. Review active/<node>/work/; promote settled
+conclusions to references/<topic>.md and meaningful outcomes to the daily journal.
+Mark closed discussions and retain them for whole-folder archival. Carry only
+unfinished work forward, with links to its prior revision. Never silently turn
+proposals into accepted decisions. Use the write lock for edits and rollover.
+Legacy projects keep the existing scratch-to-structured-file routing.
+Do not stage, commit or push without project-local authorization.
 
-## Steps
-
-1. Read `memory/scratch/index.md` and the relevant scratch files.
-2. For each scratch file, decide whether it should be promoted, kept open, or deleted.
-3. Promote durable outcomes into the appropriate place:
-   - dated work into today's note under `memory/notes/`
-   - experiment or evaluation state into `memory/runs.md`
-   - durable findings into `memory/learnings.md`
-   - decisions into `memory/decisions.md`
-   - project status, blocker, latest useful result, or next action into `memory/index.md`
-4. If a scratch file remains open, update its next action and keep it compact.
-5. If a scratch file is fully routed, delete it or mark it closed according to the project's preference.
-6. Do not stage, commit, or push unless the user explicitly asks from this project repository.
+For enabled projects consult the sibling remember skill's references/commitments.md.
+When promoting a concrete unresolved responsibility, match existing obligations
+first. An inference can become a proposal only. No automatic confirmation from
+draft text, no TickTick publication and no event for ordinary ideas.

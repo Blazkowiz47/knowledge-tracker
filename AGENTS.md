@@ -22,7 +22,7 @@ Project memory is authoritative. Knowledge-base synthesis is derived and may be 
 - Never edit external project source, configs, datasets, outputs, or unrelated documentation from a knowledge-base task.
 - Never stage, commit, or push an external project repository unless the user explicitly overrides this boundary for that repository.
 
-After knowledge-base edits, run `git status --short`, stage only current-task files, create a compact commit, and push the current branch. Report failures and leave the repository state clear.
+Keep personal vaults private. The starter repository is public. Never publish a user's vault to the starter remote. Without a configured private Git destination, work locally and skip Git publication and scheduled Git sync. With an authorized private destination, check status, stage only the current work, commit compactly and push the current branch. This rule applies to all commands and procedures. Public template maintenance requires explicit authorization and must contain only generic changes.
 
 ## Public Command Surface
 
@@ -53,9 +53,9 @@ Low-level commands such as `/device-sync`, `/aggregate-sync`, `/ingest`, individ
 - `system/registry/nodes.yaml` is the canonical node registry and coordinator declaration.
 - `system/registry/projects.yaml` maps workstreams to project paths per node.
 - `KB_NODE_NAME` must resolve to a canonical node or declared alias. Ask during interactive runs when unknown; unattended runs fail safely.
-- Prefer exactly one project daily note per project/work-date/node: `memory/notes/YYYY-MM-DD-<node>.md`.
-- Topic-specific working documents belong in `memory/scratch/`; do not encode topics after the node suffix.
-- Continue reading unsuffixed daily notes as legacy/default-node notes.
+- New projects use [progressive memory v2](system/procedures/progressive_memory.md). Read memory/index.md, detect memory/layout.json, then use the project timezone, the canonical node and the remember helper's lock and rollover protocol.
+- Preserve one active journal per node and one archived bundle per work date and node. Topic drafts belong in active/<node>/work/. Ingest by stable source identity and journal hash.
+- Existing projects without a layout marker retain legacy daily notes and scratch until an explicit migration. Never roll over a project from KB sync.
 
 ## Sync Model
 
@@ -93,7 +93,7 @@ Follow `system/procedures/initialise_project.md` and preserve all project instru
 <!-- END KNOWLEDGE TRACKER MEMORY DIRECTIVES -->
 ```
 
-New projects receive four public memory skills under both `.agents/skills/` and `.claude/skills/`: `remember`, `scratch`, `organise-scratch`, and `check-initialisation`. `remember` infers activity, runs, decisions, learnings, and status destinations.
+Install the full `remember`, `recall`, `task`, `scratch`, `organise-scratch` and `check-initialisation` bundles on both agent surfaces. Read-only recall and sync never write project memory. Keep provider integrations and commitment exchange off until explicitly configured.
 
 Old direct-name skills and `memory/commands/` are compatibility surfaces. Remove only exact-template copies after the consolidated skills exist; preserve and report custom instructions.
 

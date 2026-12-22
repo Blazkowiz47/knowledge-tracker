@@ -18,7 +18,7 @@ Use this skill as a thin Codex adapter for the knowledge-base project-memory ini
 
 - Require a target project path.
 - Use optional user-provided project name, workstream slug, domain, tags, node name, and initial directions when available.
-- If the user provides initial contents or directions, seed them only into allowed memory and workstream files, such as `memory/index.md`, today's project note, `memory/scratch/`, or the KB workstream pages.
+- If the user provides initial contents or directions, seed them only into allowed memory and workstream files, such as `memory/index.md`, the active journal, `memory/active/<node>/work/`, or the KB workstream pages.
 - If no initial contents are provided, create the empty scaffold from templates.
 
 ## Boundaries
@@ -28,3 +28,7 @@ Use this skill as a thin Codex adapter for the knowledge-base project-memory ini
 - Do not edit target project source code, experiment files, configs, outputs, or unrelated docs.
 - Do not stage, commit, or push the target project repository.
 - After knowledge-base edits, commit and push only the knowledge-base repository according to `AGENTS.md`.
+
+## Memory layout
+
+Read `system/procedures/progressive_memory.md`. Use v2 for new projects. Preserve older layouts until an explicit migration request. Both agent surfaces need the full six skill bundles, including the remember and task helper files. Do not opt anyone into a provider during setup.

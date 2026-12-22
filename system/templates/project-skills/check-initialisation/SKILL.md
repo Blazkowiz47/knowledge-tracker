@@ -3,30 +3,31 @@ name: check-initialisation
 description: Use only when the user invokes /check-initialisation or asks to verify, repair, align, migrate, or finish this project's memory initialization.
 ---
 
-# Check Initialisation
+# Check project memory
 
-Follow the project `AGENTS.md` memory directives. This skill is a project-local shortcut; it does not override project instructions.
+Follow AGENTS.md. Detect memory/layout.json before checking paths. No marker
+means legacy; do not migrate unless requested. Read the validated KB's
+system/procedures/initialise_project.md and, for migration, progressive_memory.md.
 
-## Steps
+Version 2 requires index.md, layout.json, and active/<node>/{index.md,journal.md,
+record.json}. Historical bundles have the same three files. References, work,
+integrations and tasks are created only when needed; do not refill empty legacy
+scaffolds. Run the remember helper's scan to detect duplicate journal identities.
+Check rollover transactions, lock ownership, summaries and links; never steal locks.
 
-1. Confirm required memory files exist:
-   - `memory/index.md`
-   - `memory/devices.md`
-   - `memory/runs.md`
-   - `memory/learnings.md`
-   - `memory/decisions.md`
-   - `memory/notes/`
-   - `memory/scratch/index.md`
-   - `memory/integrations/index.md`
-2. Confirm consolidated project-local memory skills exist for `remember`, `scratch`, `organise-scratch`, and `check-initialisation` under both `.agents/skills/` and `.claude/skills/`.
-3. Confirm `AGENTS.md` contains exactly one project memory block.
-4. Confirm `CLAUDE.md` is a regular file whose first non-empty line is exactly `@AGENTS.md`, unless the user explicitly asked to skip it.
-5. Treat old direct-name skills and `memory/commands/` as compatibility surfaces. Remove exact-template copies only after `remember` covers their behavior; preserve/report custom instructions.
-6. If provider-specific integration files exist, align their local folders and drafts/ledgers without requiring external tools or authentication.
-7. Align missing memory infrastructure when it is safe to do so, preserving all existing project instructions and memory content.
-8. If existing instructions conflict or preservation is ambiguous, stop and ask the user.
-9. Do not stage, commit, or push unless the user explicitly asks from this project repository.
+Verify one marked AGENTS block and a regular CLAUDE.md importing @AGENTS.md first.
+Install all six skills on both surfaces, including complete remember and task
+bundles. Compare existing resources with exact canonical Git-history versions;
+refresh template copies and preserve/report custom content. Preserve enabled
+integration policies, task IDs and unique instructions. Legacy projects retain
+their required notes/structured files and existing compatibility rules.
 
-## Report
+Validate only memory infrastructure. No remote task creation, software install,
+external project staging/commit/push, or automatic portfolio-wide migration.
 
-Report whether initialization is correct, what was aligned, and any remaining issue.
+Compare the complete remember bundle on both surfaces, including
+references/commitments.md and scripts/commitments.py. Preserve custom resources.
+Only validate the optional integration if memory/integrations/bhaan.json is enabled.
+For that project confirm registry identity and compare read-only context results
+on both surfaces. Never enroll other projects, record test events in real memory,
+publish cards, or require a live Bhaan installation during alignment.

@@ -1,5 +1,7 @@
 # Procedure: Organise Scratch
 
+Project-local v2 drafts live in `memory/active/<node>/work/<topic>/`. Follow the local remember protocol before any project writes. A KB cleanup covers only the vault inbox.
+
 Follow this procedure when the user runs `/organise-scratch` or asks to clean up `wiki/scratch/` and route the captured notes to their proper homes.
 
 The router is a written agent procedure, not a script. Perform the steps directly with normal file operations.

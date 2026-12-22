@@ -6,7 +6,7 @@ It is intentionally empty: clone it, rename it if you want, and let your own pro
 
 ## Quick Start
 
-1. Fork this repository or clone it into a new private repository.
+1. Start with an empty folder in Bhaan or copy this template into your own private repository.
 2. Open the repository as an Obsidian vault, or edit the Markdown files directly.
 3. Register nodes and the coordinator in `system/registry/nodes.yaml`, then set `KB_NODE_NAME` to a canonical node.
 4. Start from `wiki/index.md` and run `/day start` to generate `wiki/today.md`.
@@ -18,31 +18,21 @@ It is intentionally empty: clone it, rename it if you want, and let your own pro
 
 This scaffold is meant to become your own private knowledge base. The template itself should stay reusable and empty; your fork or clone is where personal logs, project paths, workstreams, and decisions should live.
 
-### Option A: Fork On GitHub
+### Start locally
 
-1. Fork the repository.
-2. Make your fork private if you plan to store personal or company context.
-3. Clone your fork:
+Choose an empty folder in Bhaan and save it, or download the source archive and unpack it into a new folder. The folder can be used directly with Obsidian, Codex or Claude Code. Local use requires no Git remote. Keep your notes private. Connect only a destination you control if you later want Git sync.
 
-   ```sh
-   git clone git@github.com:<you>/<your-knowledge-base>.git
-   cd <your-knowledge-base>
-   ```
+### Use a private Git remote
 
-4. Optional: rename the repository to something personal, such as `knowledge-base`, `research-memory`, or `work-brain`.
-5. Open the folder in Obsidian, Codex, Claude Code, or your editor.
-
-### Option B: Clone Without Forking
+Create an empty private repository on your own account first. Replace the destination below with its URL.
 
 ```sh
-git clone git@github.com:<source-org>/knowledge-tracker.git my-knowledge-base
+git clone https://github.com/Blazkowiz47/knowledge-tracker.git my-knowledge-base
 cd my-knowledge-base
 git remote remove origin
 git remote add origin git@github.com:<you>/<private-repo>.git
-git push -u origin main
+git push -u origin HEAD
 ```
-
-Use this when you want a clean private repository that starts from the template without retaining a fork relationship.
 
 ### First Personalization Pass
 
@@ -59,16 +49,26 @@ Use this when you want a clean private repository that starts from the template 
 4. Set a stable device name before writing device-aware notes:
 
    ```sh
+   export KB_ROOT="$PWD"
    export KB_NODE_NAME=work-laptop
    ```
 
-5. Commit your first personalized version:
+5. If using your own private remote, review your changes before committing:
 
    ```sh
-   git add .
+   git status --short
+   git add system/registry wiki/index.md wiki/today.md
    git commit -m "Initialize personal knowledge tracker"
    git push
    ```
+
+## Project memory v2
+
+For a first project, follow [Getting started](wiki/getting-started.md). The two registries in `system/registry/` are intentionally empty. One project can have several node paths. Bhaan displays registered projects with `sync: true` even before they have cards. Registry discovery does not enable AI, publish tasks or run project code.
+
+New projects get complete Codex and Claude bundles for remember, recall, task, scratch, organise-scratch and check-initialisation. The memory helper uses Python 3.9+ and the standard library. Optional commitment exchange also needs PyYAML or Ruby with YAML support. All integrations start disabled.
+
+Read the [lifecycle and migration procedure](system/procedures/progressive_memory.md) before migrating an older project. Test the template with disposable data using `python3 -B -m unittest discover -s system/tests` and `node --test system/tests/*.test.mjs`.
 
 ## Agent Workflow
 
@@ -79,7 +79,7 @@ When using an agent:
 1. Start the agent from this knowledge-base repository when planning, syncing, or organizing work.
 2. Initialize project memories from here by giving the agent a project path.
 3. Work inside individual repositories as usual.
-4. Let project-level agents maintain date-wise project memory in `memory/notes/`.
+4. Let project agents maintain [progressive memory v2](system/procedures/progressive_memory.md) in `memory/active/<node>/`. Existing legacy projects keep their daily notes until an explicit migration.
 5. Optionally connect project memory to external systems through `memory/integrations/`, keeping local memory canonical and using drafts when tools are unavailable.
 6. Return here and run `/sync`; the node registry selects publisher or coordinator behavior.
 7. Use `/day close` for inbox cleanup, meaningful synthesis, and carry-forward.

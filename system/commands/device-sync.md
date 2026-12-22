@@ -1,5 +1,9 @@
 # Command: /device-sync
 
+## Project memory discovery
+
+Follow `system/procedures/progressive_memory.md` before applying legacy daily-note examples below. For version 2, run the trusted template helper's read-only `scan`, read journals at `current_path` and keep the logical source and journal hash in the ledger. A move to history alone creates no new work. Never roll over external memory during sync or review. Skip private commitment payloads during synthesis.
+
 Internal publisher primitive selected automatically by `/sync`.
 
 Conflict-safe device sync for multi-device setups.
