@@ -18,7 +18,7 @@ Use:
 KB_NODE_NAME
 ```
 
-`KB_NODE_NAME` is the stable lowercase node slug for the current device or server, for example `mobai`, `oslo-laptop`, `workstation-01`, or `a100-node-01`.
+`KB_NODE_NAME` is the stable lowercase node slug for the current device or server, for example `compute-01`, `work-laptop`, `workstation-01`, or `gpu-node-01`.
 
 If a device-scoped summary is requested and `KB_NODE_NAME` is not set or cannot be read, ask the user for the stable node name. Do not invent generic node names.
 
@@ -53,10 +53,10 @@ Device summaries should include compact metadata when useful:
 
 ```yaml
 scope: device-day
-node: mobai
+node: compute-01
 period: 2026-05-04
 sources:
-  - /absolute/path/to/project/memory/notes/2026-05-04-mobai.md
+  - /absolute/path/to/project/memory/notes/2026-05-04-compute-01.md
 last_refreshed_at:
 ```
 
@@ -68,7 +68,7 @@ Combined summaries should record coverage when the source set is incomplete or u
 
 ```yaml
 coverage:
-  nodes: [mobai, oslo-laptop]
+  nodes: [compute-01, work-laptop]
   missing_nodes: [workstation-01]
   source_level: combined-days-and-device-days
 ```

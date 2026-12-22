@@ -82,7 +82,7 @@ If the agent hits a model limit, rate limit, weekly limit, network failure, unav
 Acceptable visibility-only entry:
 
 ```md
-- Pending synthesis: detected `cfpl-raghu` note for `2026-05-04` from node `mobai`; source at `/path/to/project/memory/notes/2026-05-04-mobai.md`.
+- Pending synthesis: detected `example-project` note for `2026-05-04` from node `compute-01`; source at `/path/to/project/memory/notes/2026-05-04-compute-01.md`.
 ```
 
 This entry is not a durable summary and must not cause the source to be marked `ingested`.
