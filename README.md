@@ -66,9 +66,15 @@ git push -u origin HEAD
 
 For a first project, follow [Getting started](wiki/getting-started.md). The two registries in `system/registry/` are intentionally empty. One project can have several node paths. Bhaan displays registered projects with `sync: true` even before they have cards. Registry discovery does not enable AI, publish tasks or run project code.
 
-New projects get complete Codex and Claude bundles for remember, recall, task, scratch, organise-scratch and check-initialisation. The memory helper uses Python 3.9+ and the standard library. Optional commitment exchange also needs PyYAML or Ruby with YAML support. All integrations start disabled.
+New projects get complete Codex and Claude bundles for remember, recall, scratch, organise-scratch and check-initialisation. The memory helper uses Python 3.9+ and the standard library. Optional commitment exchange also needs PyYAML or Ruby with YAML support. All integrations start disabled.
 
-Read the [lifecycle and migration procedure](system/procedures/progressive_memory.md) before migrating an older project. Test the template with disposable data using `python3 -B -m unittest discover -s system/tests` and `node --test system/tests/*.test.mjs`.
+Read the [lifecycle and migration procedure](system/procedures/progressive_memory.md) before migrating an older project. Test the template with disposable data using `python3 -B -m unittest discover -s system/tests`.
+
+### Bring your own task integration
+
+Knowledge Tracker leaves `/task` unconfigured. To add it, create a `task/SKILL.md` under `.agents/skills/` for Codex or `.claude/skills/` for Claude Code in the vault or project where you want it. Set `name: task` and a short `description` in the YAML frontmatter. Define the destination, when to publish, and how to handle retries. Keep credentials outside the repository.
+
+Project setup and checks preserve your skill and existing receipts. If you upgraded from an older starter, review any existing `task` skill on each surface before replacing it. [Task storage](wiki/tasks/README.md) is optional.
 
 ## Agent Workflow
 

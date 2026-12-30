@@ -35,18 +35,21 @@ file whose first nonempty line is @AGENTS.md; preserve unique complementary Clau
 instructions below it. Replace only an AGENTS symlink; ambiguous other symlinks or
 conflicts need review. Do not duplicate the full AGENTS text.
 
-Install remember, recall, task, scratch, organise-scratch and check-initialisation
+Install remember, recall, scratch, organise-scratch and check-initialisation
 from system/templates/project-skills/ on BOTH surfaces. Install complete bundles,
-including remember references/scripts and task references/headless.md plus
-scripts/ticktick_sections.mjs. Compare each existing file byte-for-byte against
+including all remember references and scripts. Compare each existing file byte-for-byte against
 current and Git-history canonical template versions; refresh exact template copies,
 install absent files and preserve/report customized files. If custom entrypoints
 conflict with new bundles, report manual alignment instead of overwriting them.
 Remove legacy direct-name skills or memory/commands only if exact historical
 copies are fully replaced by the consolidated skills. Preserve custom fallback.
-No plugin auth, CLI installation, remote task/section creation or provider enabling
-is required or authorized by initialization. Preserve existing integration policies,
-local provider files/folders and all task IDs; unavailable adapters do not block it.
+
+The five memory skills are the entire required set. Never install, refresh or
+remove a `task` skill during initialization or checks. If one already exists,
+leave its files, policies, captures and receipts intact. Its absence is normal.
+Preserve existing integrations and their local policies. Setup never enables
+providers, authenticates clients or publishes tasks. Missing adapters do not
+block memory setup.
 
 ## Register and summarize
 
@@ -58,7 +61,7 @@ existing sync opt-outs. Add nodes
 only with user-supplied stable identity. New workstreams use the five workstream
 templates (index, learnings, decisions, runs, logs); project memory layout does not
 change the KB's derived workstream layout. Frontmatter: workstream, state (default
-next), last_activity, review_after, task_list when explicitly known. Domain/category
+next), last_activity, review_after. Domain/category
 must not be inferred from the node. Reuse existing workstream lifecycle state.
 
 Keep the Context Card compact: status, domain/tags, path, memory creation/alignment,
@@ -68,7 +71,7 @@ findings exist. Record meaningful setup in today's KB log and its month index.
 
 ## Verify and publish
 
-Check layout-specific files, six skills/full bundles on both surfaces, exactly one
+Check layout-specific files, five complete skill bundles on both surfaces, exactly one
 AGENTS block, regular CLAUDE import, registry/path, five workstream pages and links.
 For v2 verify summaries, stable identities, migration checks and read-only scan.
 Confirm project HEAD/index remain unchanged. Run KB git status, stage only current

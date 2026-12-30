@@ -4,7 +4,7 @@ Version 2 is the default for new initialization. Existing projects remain legacy
 until explicitly migrated; check-initialisation must recognize both layouts.
 The portable operational contract is in
 `system/templates/project-skills/remember/references/progressive-memory.md`.
-Install the complete remember bundle on both agent surfaces, as well as task.
+Install the complete remember bundle on both agent surfaces.
 
 ## New projects
 

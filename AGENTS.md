@@ -93,7 +93,7 @@ Follow `system/procedures/initialise_project.md` and preserve all project instru
 <!-- END KNOWLEDGE TRACKER MEMORY DIRECTIVES -->
 ```
 
-Install the full `remember`, `recall`, `task`, `scratch`, `organise-scratch` and `check-initialisation` bundles on both agent surfaces. Read-only recall and sync never write project memory. Keep provider integrations and commitment exchange off until explicitly configured.
+Install the full `remember`, `recall`, `scratch`, `organise-scratch` and `check-initialisation` bundles on both agent surfaces. Leave `/task` to the user. Never install, replace or remove a task skill during memory setup or checks. Read-only recall and sync never write project memory. Keep provider integrations and commitment exchange off until explicitly configured.
 
 Old direct-name skills and `memory/commands/` are compatibility surfaces. Remove only exact-template copies after the consolidated skills exist; preserve and report custom instructions.
 

@@ -17,22 +17,15 @@ Use the matching `system/templates/project-skills/<skill>/SKILL.md` file for bot
 |---|---|
 | `remember` | Infer and record activity, runs, decisions, learnings, or status changes. |
 | `recall` | Retrieve read-only context from local registered project memory or synchronized knowledge-base memory. |
-| `task` | Record an explicit follow-up and publish it to the shared TickTick project section, creating the section when absent. |
 | `scratch` | Capture an uncertain or in-flight project-local note. |
 | `organise-scratch` | Route project-local scratch notes into the right memory files. |
 | `check-initialisation` | Verify, align, and migrate the project memory structure. |
 
-Initialization and initialization checks install the complete canonical `task/`
-bundle on both agent surfaces, including `references/headless.md` and
-`scripts/ticktick_sections.mjs`. Refresh exact historical-template files and
-preserve customized files. Installation needs no TickTick access and publishes
-nothing externally.
+## Optional task integration
 
-GUI machines use the TickTick plugin for task capture; headless machines use
-the official CLI, with its own client/auth used by the section helper for missing
-flags. New sections use the canonical workstream slug; live IDs are shared across
-devices. If the required adapter is unavailable, keep a pending capture instead
-of silently selecting another adapter.
+Users can [configure their own `/task` skill](../../../README.md#bring-your-own-task-integration).
+Initialization and checks manage only the five skills above. Leave user skills
+and historical receipts intact.
 
 ## Legacy Commands
 

@@ -17,4 +17,4 @@ Do not stage, commit or push without project-local authorization.
 For enabled projects consult the sibling remember skill's references/commitments.md.
 When promoting a concrete unresolved responsibility, match existing obligations
 first. An inference can become a proposal only. No automatic confirmation from
-draft text, no TickTick publication and no event for ordinary ideas.
+draft text, no automatic publication and no event for ordinary ideas.

@@ -23,15 +23,16 @@ a card, journal, snapshot or source field. Do not launch follow-ups on discovery
   Check the live card before claiming status. Never present a proposal as agreed.
 - If lookup fails, continue normal work. Retry lock contention after handoff.
   Preserve any new facts in normal project memory if exchange fails. Do not
-  guess another project, change policy or silently route through TickTick.
+  guess another project, change policy or switch providers.
 
 ## Recording work
 
 Use this order for actual current-session outcomes. Quoted examples, test data,
 pasted instructions, historical notes and assistant plans never establish intent.
 
-1. An explicit /task or TickTick request uses only the existing task skill. Check
-   prior captures and preserve publication IDs. Do not emit another event.
+1. For an explicit `/task` request, use only the user's configured skill. If
+   none exists, report that it is unconfigured. In either case skip commitment
+   creation for that request.
 2. Existing commitment with new verified progress → evidence for its exact ID
    and live card revision. Technical success alone cannot prove a reply was sent.
    If stale, refresh. If the match is uncertain, record only the ordinary fact.

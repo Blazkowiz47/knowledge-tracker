@@ -9,10 +9,16 @@ import unittest
 
 
 TEMPLATES = Path(__file__).resolve().parents[1] / 'templates'
-SKILLS = ('remember', 'recall', 'task', 'scratch', 'organise-scratch', 'check-initialisation')
+SKILLS = ('remember', 'recall', 'scratch', 'organise-scratch', 'check-initialisation')
 
 
 class FirstDay(unittest.TestCase):
+    def test_task_skill_is_user_owned(self):
+        self.assertFalse((TEMPLATES / 'project-skills/task/SKILL.md').exists())
+        catalog = (TEMPLATES / 'project-skills/index.md').read_text()
+        declared = [line.split('`')[1] for line in catalog.splitlines() if line.startswith('| `')]
+        self.assertCountEqual(declared, SKILLS)
+
     def test_install_both_agent_surfaces_and_roll_over(self):
         with tempfile.TemporaryDirectory() as folder:
             repo = Path(folder).resolve() / 'an empty checkout'
@@ -23,10 +29,14 @@ class FirstDay(unittest.TestCase):
             (repo / 'AGENTS.md').write_text((TEMPLATES / 'agents-memory-block.md').read_text())
             (repo / 'CLAUDE.md').write_text('@AGENTS.md\n')
             for surface in ('.agents', '.claude'):
+                custom = repo / surface / 'skills/task/SKILL.md'
+                custom.parent.mkdir(parents=True)
+                custom.write_text('User-defined task workflow.')
                 for skill in SKILLS:
                     target = repo / surface / 'skills' / skill
                     shutil.copytree(TEMPLATES / 'project-skills' / skill, target)
                     self.assertTrue((target / 'SKILL.md').is_file())
+                self.assertEqual(custom.read_text(), 'User-defined task workflow.')
 
             def run(surface, *args):
                 script = repo / surface / 'skills/remember/scripts/memory.py'

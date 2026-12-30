@@ -16,9 +16,10 @@ scaffolds. Run the remember helper's scan to detect duplicate journal identities
 Check rollover transactions, lock ownership, summaries and links; never steal locks.
 
 Verify one marked AGENTS block and a regular CLAUDE.md importing @AGENTS.md first.
-Install all six skills on both surfaces, including complete remember and task
-bundles. Compare existing resources with exact canonical Git-history versions;
-refresh template copies and preserve/report custom content. Preserve enabled
+Install all five memory skills on both surfaces, including the complete remember
+bundle. Leave any user-configured `/task` skill untouched.
+Compare existing resources with exact canonical Git-history versions.
+Refresh template copies and preserve/report custom content. Preserve enabled
 integration policies, task IDs and unique instructions. Legacy projects retain
 their required notes/structured files and existing compatibility rules.
 

@@ -3,7 +3,6 @@ workstream: {{WORKSTREAM_SLUG}}
 state: next
 last_activity: {{DATE}}
 review_after:
-task_list:
 ---
 
 # {{PROJECT_NAME}}

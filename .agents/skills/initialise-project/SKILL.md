@@ -31,4 +31,4 @@ Use this skill as a thin Codex adapter for the knowledge-base project-memory ini
 
 ## Memory layout
 
-Read `system/procedures/progressive_memory.md`. Use v2 for new projects. Preserve older layouts until an explicit migration request. Both agent surfaces need the full six skill bundles, including the remember and task helper files. Do not opt anyone into a provider during setup.
+Read `system/procedures/progressive_memory.md`. Use v2 for new projects. Preserve older layouts until an explicit migration request. Install all five memory skills on both surfaces, including the full `remember` bundle. Preserve any user-configured `/task` skill. Do not opt anyone into a provider during setup.
